@@ -13,5 +13,6 @@
 ## MVP of PrayIt
 - Open up to a list of people to pray for
 - Tap a person to get details
+- Edit a person
 - People sorted by user-defined tags
 - Can only add one tag and search one tag
