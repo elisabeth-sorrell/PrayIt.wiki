@@ -5,4 +5,4 @@ Hex codes for color palette:
 #f69000
 #53b1b1
 #f6c624
-Color Palette is [http://paperheartdesign.com/blog/color-palette-outstanding-orange](Marigold dew)
+Color Palette is [Marigold dew](http://paperheartdesign.com/blog/color-palette-outstanding-orange)
